@@ -3,7 +3,7 @@ https://github.com/aelkhoury79/Coursera_Capstone/issues/1#issue-674602045
 # Introduction/Business Problem
 
 https://github.com/aelkhoury79/Coursera_Capstone/issues/1#issue-674602045
-
+![xxx](https://github.com/aelkhoury79/Coursera_Capstone/issues/1#issue-674602045)
 Charles is a young Parisian entrepreneur, onwer of a trendy fast-food restaurant in Paris.
 During the COVID19 crisis, he faced a difficult financial situation, with a forced 3 month closure and a reduced number of customers due to space restrictions and a reduced number of tourists in the French capital.
 In a bold move, he decides to adopt a new approach and invest in 2 food trucks specialised in "gourmet" but affordable snacks.
