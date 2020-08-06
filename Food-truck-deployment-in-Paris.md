@@ -1,3 +1,5 @@
+![](https://github.com/aelkhoury79/Coursera_Capstone/issues/1#issue-674602045)
+
 # Introduction/Business Problem
 
 Charles is a young Parisian entrepreneur, onwer of a trendy fast-food restaurant in Paris.
