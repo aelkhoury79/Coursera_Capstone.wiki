@@ -52,13 +52,33 @@ Using Kmeans clustering, we identify 5 clusters:
 * Cluster 3: Small communes, high-density of population and jobs
 * Cluster 4: Medium communes, well off and residential
 
-Using Folio maps, we project cluster results on a Paris map:
+Using Folio maps, we project cluster results (3 most attractive) on a Paris map:
 * Light Blue: Cluster 3 : Paris 1 and "grand boulevards" area
 * Violet: Cluster 1: Wealthy and students areas
 * orange: Cluster 4: Well off, residential areas
 
 
 ![image](https://user-images.githubusercontent.com/68711509/89584501-74f3e600-d83c-11ea-8ee8-56c9aa64ebfa.png)
+
+This of course will not come as a surprise for Paris lovers. Paris is a heavily "centralized city", where the "inner" area (inside the périphérique) is the historically dynamic and attractive area.
+We however see an emergence of a wealthy and vibrant suburbal area, especially on the west side (Neuilly, Boulogne, Issy les Moulineaux)
+
+We take a closer look at our most attractive clusters:
+
+Cluster4:
+![image](https://user-images.githubusercontent.com/68711509/89585311-e8e2be00-d83d-11ea-8254-8e0620f75a70.png)
+
+Cluster3:
+![image](https://user-images.githubusercontent.com/68711509/89585364-00ba4200-d83e-11ea-9191-7045a4a82be1.png)
+
+Cluster1:
+![image](https://user-images.githubusercontent.com/68711509/89585397-129be500-d83e-11ea-881b-317f700e4666.png)
+
+The results confirm our intuition:
+Downtown remains highly attractive but competition is fierce. We will keep Paris 6 the student "Latin quarters" as it is the only commune where predicted number of restaurants still exceeds the actual figure.
+We see however, that the wealthy close suburbs (cluster 4) still seem to offer interesting potential. In particular "Issy-les-Moulineaux".
+
+For the rest of this project of the analysis, we take a closer look at Paris6 and Issy les Moulineaux
 
 ## Discussion 
 
