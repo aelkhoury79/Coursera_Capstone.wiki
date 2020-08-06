@@ -8,7 +8,6 @@ During the COVID19 crisis, he faced a difficult financial situation, with a forc
 In a bold move, he decides to adopt a new approach and invest in 2 food trucks specialised in "gourmet" but affordable snacks.
 As investors and financial institutions are reluctant to provide loans, he comes to conclusion that a strong business plan is required, proving he can maximise profits by selecting a set of locations, based on a scientific approach.  
 
-![xxx](https://github.com/aelkhoury79/Coursera_Capstone/issues/1#issue-674602045)
 
 He contacts Capstone Partners Limited, a consulting company specialized in offering data science services for businesses.
 As a junior Capstone data scientist team member, I will support Charles in finding the best food-truck locations
