@@ -21,28 +21,28 @@ As a starting point I decide to breakdown the Paris area by neighborhoods, and l
 - Basic statistics per neighborhood
 https://data.iledefrance.fr/api/records/1.0/search/?dataset=base-comparateur-de-territoires&q=&facet=dep
 
-- Employment
-https://data.iledefrance.fr/api/records/1.0/search/?dataset=emploi-au-quart-de-1968-a-2016-dile-de-france&q=
-
 - List of services (garages, hospitals, post offices, etc...)
 https://data.iledefrance.fr/api/records/1.0/search/?dataset=les-services-aux-particuliers-par-commune-ou-arrondissement-base-permanente-des-&q=&facet=departement&facet=libelle_de_commune
-
-## Targeted demographic data
-
-Locations typically associated with busy people "on the move"
-
-- List of POS selling metro tickets
-https://data.iledefrance.fr/api/records/1.0/search/?dataset=liste_des_commerces_de_proximite_agrees_par_la_ratp&q=&sort=code_postal&facet=dea_fermeture&facet=ville
-
-- List of newspaper stands
-https://data.iledefrance.fr/api/records/1.0/search/?dataset=carte-des-kiosques-presse-a-paris&q=&facet=arrdt
 
 The data used is number of freely available datasets provided by the Paris region, on an open data platform: 
 https://data.iledefrance.fr/explore/?sort=modified 
 
 ## Competition outlook data 
-To complement this data, I will use Foursquare APIs to perform a benchmark on fast-food restaurants (a segment that can be considered as a direct competitor to the food truck business 
+To complement this data, we will use Foursquare APIs to perform an analysis of types of restaurants per commune 
+
+## Methodology 
+As a first approach, we will perform a generic clustering of Paris communes using base population statistics, services provided and number of restaurants.
+Using this first analysis, we will perform a first selection of communes with a good potential for foodtrucks as per guidelines from Charles:
+- Above average wealthy neighborhood
+- High density and traffic
+- Predominance of working population
+
+Using multilinear regression analysis, we will setup a prediction model of number of restaurants per commune based on selected criteria
+We will then compare predictions to actual results and pay close attentions to communes where theoretical number of restaurants far exceeds reality, in theory a sign of further "potential" for restaurant opening  
+
+## Results
+
+## Discussion 
 
 
-
-
+## Conclusion
