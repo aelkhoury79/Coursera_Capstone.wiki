@@ -78,7 +78,23 @@ The results confirm our intuition:
 Downtown remains highly attractive but competition is fierce. We will keep Paris 6 the student "Latin quarters" as it is the only commune where predicted number of restaurants still exceeds the actual figure.
 We see however, that the wealthy close suburbs (cluster 4) still seem to offer interesting potential. In particular "Issy-les-Moulineaux".
 
-For the rest of this project of the analysis, we take a closer look at Paris6 and Issy les Moulineaux
+For the rest of this project of the analysis, we take a closer look at Paris6 and Issy les Moulineaux.
+
+![image](https://user-images.githubusercontent.com/68711509/89585767-c1d8bc00-d83e-11ea-9f9c-e052c9c5cc74.png)
+
+Luckily, we don't see a predominance of fast food or street food. The Parisian landscape is still dominated by traditional restaurants, with less choice for snacking and cheap, fastly available food. This is not a surprise, given the rent cost in Paris. 
+This at least confirms the initial business intuition of targeting the food truck segment as a high potential segment in paris in general.
+
+Should Charles decide to take a closer look at paris6 and issy-les-Moulineaux, he will need to find a suitable location. At this stage he will need to map the existing venues and target a spot with high traffic but with limited restaurant offering
+
+Paris6:
+
+![image](https://user-images.githubusercontent.com/68711509/89586095-55aa8800-d83f-11ea-8b68-6cef455a1de6.png)
+
+
+Issy-les-Moulineaux
+
+![image](https://user-images.githubusercontent.com/68711509/89586238-9efad780-d83f-11ea-9b7d-c56da4e8fcdd.png)
 
 ## Discussion 
 
