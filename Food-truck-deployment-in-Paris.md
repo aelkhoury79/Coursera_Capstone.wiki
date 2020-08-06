@@ -13,7 +13,7 @@ He contacts Capstone Partners Limited, a consulting company specialized in offer
 As a junior Capstone data scientist team member, I will support Charles in finding the best food-truck locations
 
 # Datasets used
-As a starting point I decide to breakdown the Paris area by neighborhoods, and look for a number of statistical indicators, based on an initial business discussion:
+As a starting point we decide to breakdown the Paris area by neighborhoods, and look for a number of statistical indicators, based on an initial business discussion:
 
 ## Basic data:
 
