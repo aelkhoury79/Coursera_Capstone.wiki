@@ -90,16 +90,34 @@ This at least confirms the initial business intuition of targeting the food truc
 
 Should Charles decide to take a closer look at paris6 and issy-les-Moulineaux, he will need to find a suitable location. At this stage he will need to map the existing venues and target a spot with high traffic but with limited restaurant offering
 
-Paris6:
+**Paris6:**
 
 ![image](https://user-images.githubusercontent.com/68711509/89586095-55aa8800-d83f-11ea-8b68-6cef455a1de6.png)
 
 
-Issy-les-Moulineaux
+**Issy-les-Moulineaux**
 
 ![image](https://user-images.githubusercontent.com/68711509/89586238-9efad780-d83f-11ea-9b7d-c56da4e8fcdd.png)
 
 ## Discussion 
 
+A few limitations need to be highlighted at this stage:
+At this is an academical exercise, performed with limited time and resources, we had to focus on a limited number of freely available datasets and use them for the exercise.
+In a real-world environment, where we are trying to launch a business venture, more time and money should be invested to select the most relevant datasets, for example a more specialized dataset of fast food restaurants, or current food truck locations.
+Furthermore, we would need to go deeper in terms of profiling traffic per location: type of individuals, peak hours, average income.
+ 
+On the methodology itself, we've used a selection of tools: K means and multiple linear regression.
+We used "number of restaurants" and selected a number of X variables which were intuitively relevant for our study.   
+In order to go further, We can of course experiment multiple models and fine tune parameters, until we reach the highest model score.
+We can repeat the same choosing different X and target variables as a selection criteria.  
+
+On the business aspects, it is important to remember that a data-driven approach only comes on top of a business-driven and entrepeneurial mindset. 
+A reality check rather than a replacement of business acumen. 
+ 
+In order to select his food truck location, we would expect Charles to use this study as a tool to "shortlist" a number of communes and location but clearly not to select the final location, which will be based on a number of additional variables: quality of the physical location itself, nearby traffic, proximity of parcs or areas customers can consume their meals, etc...
+
 
 ## Conclusion
+The study confirms the attractiveness of Paris geographical center but also highlights fierce competition looking at the number of restaurants nearby, although the food truck business still appears to offer a high potential in all neighborhoods.
+We also recommend to not to focus solely on the downtown area but consider close western suburbs, with wealthy, highly dense neighborhoods, but showing opportunities for restaurant openings vs their potential. 
+Finally, when it comes to selecting a business location, we recommend to use the data science method as location shortlisting method, to be commpleted by ground and thorough business investigation.
