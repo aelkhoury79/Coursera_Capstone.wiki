@@ -65,13 +65,16 @@ We however see an emergence of a wealthy and vibrant suburbal area, especially o
 
 We take a closer look at our most attractive clusters:
 
-Cluster4:
+**Cluster4:**
+
 ![image](https://user-images.githubusercontent.com/68711509/89585311-e8e2be00-d83d-11ea-8254-8e0620f75a70.png)
 
-Cluster3:
+**Cluster3:**
+
 ![image](https://user-images.githubusercontent.com/68711509/89585364-00ba4200-d83e-11ea-9191-7045a4a82be1.png)
 
-Cluster1:
+**Cluster1:**
+
 ![image](https://user-images.githubusercontent.com/68711509/89585397-129be500-d83e-11ea-881b-317f700e4666.png)
 
 The results confirm our intuition:
