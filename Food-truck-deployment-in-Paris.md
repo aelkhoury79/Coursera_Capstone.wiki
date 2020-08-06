@@ -46,16 +46,17 @@ Using Kmeans clustering, we identify 5 clusters:
 
 ![image](https://user-images.githubusercontent.com/68711509/89584302-23e3f200-d83c-11ea-90af-19c1a78c57a5.png)
 
-Cluster 0: Large communes, medium density, limited services
-Cluster 1: Small communes, high density, residential, well-off
-Cluster 2: Medium communes, low density
-Cluster 3: Small communes, high-density of population and jobs
-Cluster 4: Medium communes, well off and residential
+* Cluster 0: Large communes, medium density, limited services 
+* Cluster 1: Small communes, high density, residential, well-off
+* Cluster 2: Medium communes, low density
+* Cluster 3: Small communes, high-density of population and jobs
+* Cluster 4: Medium communes, well off and residential
 
-U8sing Folio maps, we project cluster results on a Paris map:
-Light Blue: Cluster 3 : Paris 1 and "grand boulevards" area
-Violet: Cluster 1: Wealthy and students areas
-orange: Cluster 4: Well off, residential areas
+Using Folio maps, we project cluster results on a Paris map:
+* Light Blue: Cluster 3 : Paris 1 and "grand boulevards" area
+* Violet: Cluster 1: Wealthy and students areas
+* orange: Cluster 4: Well off, residential areas
+
 
 ![image](https://user-images.githubusercontent.com/68711509/89584501-74f3e600-d83c-11ea-8ee8-56c9aa64ebfa.png)
 
