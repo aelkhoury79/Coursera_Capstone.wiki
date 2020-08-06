@@ -38,9 +38,19 @@ Using this first analysis, we will perform a first selection of communes with a 
 - Predominance of working population
 
 Using multilinear regression analysis, we will setup a prediction model of number of restaurants per commune based on selected criteria
-We will then compare predictions to actual results and pay close attentions to communes where theoretical number of restaurants far exceeds reality, in theory a sign of further "potential" for restaurant opening  
+We will then compare predictions to actual results and pay close attentions to communes where theoretical number of restaurants far exceeds reality, in theory a sign of further "potential" for restaurant opening.  
 
 ## Results
+
+Using Kmeans clustering, we identify 5 clusters:
+
+![image](https://user-images.githubusercontent.com/68711509/89584302-23e3f200-d83c-11ea-90af-19c1a78c57a5.png)
+
+Cluster 0: Large communes, medium density, limited services
+Cluster 1: Small communes, high density, residential, well-off
+Cluster 2: Medium communes, low density
+Cluster 3: Small communes, high-density of population and jobs
+Cluster 4: Medium communes, well off and residential
 
 ## Discussion 
 
