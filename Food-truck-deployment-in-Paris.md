@@ -6,7 +6,7 @@
 Charles is a young Parisian entrepreneur, onwer of a trendy fast-food restaurant in Paris.
 During the COVID19 crisis, he faced a difficult financial situation, with a forced 3 month closure and a reduced number of customers due to space restrictions and a reduced number of tourists in the French capital.
 In a bold move, he decides to adopt a new approach and invest in 2 food trucks specialised in "gourmet" but affordable snacks.
-As investors and financial institutions are reluctant to provide loans, he comes to conclusion that a strong business plan is required, proving he can maximise profits by selecting a set of locations, based on a scientific approach.  
+As investors and financial institutions are reluctant to provide loans, he comes to the conclusion that a strong business plan is required, proving he can maximise profits by selecting a set of locations, based on a scientific approach.  
 
 
 He contacts Capstone Partners Limited, a consulting company specialized in offering data science services for businesses.
@@ -36,7 +36,7 @@ Using this first analysis, we will perform a first selection of communes with a 
 - High density and traffic
 - Predominance of working population
 
-Using multilinear regression analysis, we will setup a prediction model of number of restaurants per commune based on selected criteria
+Using multilinear regression analysis, we will setup a prediction model for the number of restaurants per commune based on selected criteria
 We will then compare predictions to actual results and pay close attentions to communes where theoretical number of restaurants far exceeds reality, in theory a sign of further "potential" for restaurant opening.  
 
 ## Results
@@ -77,15 +77,16 @@ We take a closer look at our most attractive clusters:
 ![image](https://user-images.githubusercontent.com/68711509/89585397-129be500-d83e-11ea-881b-317f700e4666.png)
 
 The results confirm our intuition:
-Downtown remains highly attractive but competition is fierce. We will keep Paris 6 the student "Latin quarters" as it is the only commune where predicted number of restaurants still exceeds the actual figure.
-We see however, that the wealthy close suburbs (cluster 4) still seem to offer interesting potential. In particular "Issy-les-Moulineaux".
+Downtown remains highly attractive but competition is fierce. 
+We will look further into Paris 6 the student "Latin quarters" as it is the only commune where predicted number of restaurants still exceeds the actual figure.
+We see however, that the wealthy close suburbs (cluster 4) still seem to offer interesting potential, in particular "Issy-les-Moulineaux".
 
 For the rest of this project of the analysis, we take a closer look at Paris6 and Issy les Moulineaux.
 
 ![image](https://user-images.githubusercontent.com/68711509/89585767-c1d8bc00-d83e-11ea-9f9c-e052c9c5cc74.png)
 
 Luckily, we don't see a predominance of fast food or street food. The Parisian landscape is still dominated by traditional restaurants, with less choice for snacking and cheap, fastly available food. This is not a surprise, given the rent cost in Paris. 
-This at least confirms the initial business intuition of targeting the food truck segment as a high potential segment in paris in general.
+This at least confirms the initial business intuition of targeting the food truck segment as a high potential segment in Paris in general.
 
 Should Charles decide to take a closer look at paris6 and issy-les-Moulineaux, he will need to find a suitable location. At this stage he will need to map the existing venues and target a spot with high traffic but with limited restaurant offering
 
@@ -118,5 +119,5 @@ In order to select his food truck location, we would expect Charles to use this 
 
 ## Conclusion
 The study confirms the attractiveness of Paris geographical center but also highlights fierce competition looking at the number of restaurants nearby, although the food truck business still appears to offer a high potential in all neighborhoods.
-We also recommend to not to focus solely on the downtown area but consider close western suburbs, with wealthy, highly dense neighborhoods, but showing opportunities for restaurant openings vs their potential. 
-Finally, when it comes to selecting a business location, we recommend to use the data science method as location shortlisting method, to be commpleted by ground and thorough business investigation.
+We also recommend not to focus solely on the downtown area but consider close western suburbs, with wealthy, highly dense neighborhoods, but showing opportunities for restaurant openings vs their potential. 
+Finally, when it comes to selecting a business location, we recommend to use the data science method as location shortlisting method, to be completed by ground and thorough business investigation.
